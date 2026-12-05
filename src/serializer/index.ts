@@ -19,6 +19,7 @@ import { PrismaticJoint } from "../dynamics/joint/PrismaticJoint";
 import { PulleyJoint } from "../dynamics/joint/PulleyJoint";
 import { RevoluteJoint } from "../dynamics/joint/RevoluteJoint";
 import { RopeJoint } from "../dynamics/joint/RopeJoint";
+import { WinchJoint } from "../dynamics/joint/WinchJoint";
 import { WeldJoint } from "../dynamics/joint/WeldJoint";
 import { WheelJoint } from "../dynamics/joint/WheelJoint";
 
@@ -63,6 +64,7 @@ const DESERIALIZE_BY_TYPE_FIELD = {
   [PulleyJoint.TYPE]: PulleyJoint,
   [RevoluteJoint.TYPE]: RevoluteJoint,
   [RopeJoint.TYPE]: RopeJoint,
+  [WinchJoint.TYPE]: WinchJoint,
   [WeldJoint.TYPE]: WeldJoint,
   [WheelJoint.TYPE]: WheelJoint,
 };

@@ -43,6 +43,7 @@ export * from "./dynamics/joint/PrismaticJoint";
 export * from "./dynamics/joint/PulleyJoint";
 export * from "./dynamics/joint/RevoluteJoint";
 export * from "./dynamics/joint/RopeJoint";
+export * from "./dynamics/joint/WinchJoint";
 export * from "./dynamics/joint/WeldJoint";
 export * from "./dynamics/joint/WheelJoint";
 

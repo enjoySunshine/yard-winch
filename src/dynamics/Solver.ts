@@ -162,6 +162,15 @@ export class Solver {
       j.m_islandFlag = false;
     }
 
+    // Give joints a chance to wake their attached bodies before the awake
+    // islands are built, so joints that move bodies on their own (e.g. winch)
+    // keep working even when the bodies would otherwise be asleep.
+    for (let j = world.m_jointList; j; j = j.m_next) {
+      if (j.isActive()) {
+        j.initAwake(step);
+      }
+    }
+
     // Build and simulate all awake islands.
     const stack = this.m_stack;
     let loop = -1;

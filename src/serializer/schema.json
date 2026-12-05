@@ -107,6 +107,8 @@
           "motor-joint",
           "prismatic-joint",
           "revolute-joint",
+          "rope-joint",
+          "winch-joint",
           "weld-joint",
           "wheel-joint"
         ] },
@@ -148,6 +150,8 @@
         "lengthA": { "type": "number" },
         "lengthB": { "type": "number" },
         "maxLength": { "type": "number" },
+        "pullRate": { "type": "number" },
+        "firstStep": { "type": "boolean" },
         "ratio": { "type": "number" },
 
         "impulse": { "type": "number" },

@@ -203,6 +203,14 @@ export abstract class Joint {
 
   abstract initVelocityConstraints(step: TimeStep): void;
 
+  /**
+   * Called once per time step before the awake islands are built. Joints that
+   * move bodies by themselves (for example a winch hauling in a rope) use this
+   * to wake their attached bodies, otherwise a sleeping body would never be
+   * added to an island and the joint constraints would not be solved.
+   */
+  initAwake(step: TimeStep): void {}
+
   abstract solveVelocityConstraints(step: TimeStep): void;
 
   /**
